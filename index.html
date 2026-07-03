@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Validator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Smart User Validator</h1>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <select id="role">
+        <option>Intern</option>
+        <option>Developer</option>
+        <option>Manager</option>
+        <option>HR</option>
+    </select>
+    <button onclick="validateUser()">
+        Validate User
+    </button>
+    <button id="resetBtn" onclick="resetData()" style="display:none;">
+        Reset
+    </button>
+    <button onclick="darkMode()">
+        Dark Mode
+    </button>
+    <hr>
+    <h3>Output</h3>
+    <p id="welcome"></p>
+    <p id="trim"></p>
+    <p id="upper"></p>
+    <p id="lower"></p>
+    <p id="slice"></p>
+    <p id="replace"></p>
+    <p id="repeat"></p>
+    <p id="index"></p>
+    <p id="chain"></p>
+    <p id="immutability"></p>
+    <p id="truthy"></p>
+    <p id="access"></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
